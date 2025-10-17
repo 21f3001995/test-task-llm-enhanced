@@ -2,10 +2,11 @@
 
 ## Brief
 
-Generate a single-page HTML app:
-1. Display total sales from sales.csv in element #total-sales
-2. Load Bootstrap 5 from jsdelivr
-3. Include README.md with MIT License
+Update the page to:
+1. Add a table #product-sales listing each product and its sales
+2. Add a currency selector #currency-picker that converts #total-sales using rates.json
+3. Filter products by region #region-filter and update #total-sales accordingly
+4. Show Markdown content from input.md in #markdown-output
 
 
 ## Checks
